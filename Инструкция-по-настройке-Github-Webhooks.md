@@ -34,7 +34,7 @@ smee --url {АДРЕС СКОПИРОВАННЫЙ С САЙТА} --target http:/
 
 | Параметр | Техническое значение | Описание |
 | :--- | :--- | :--- |
-| **Payload URL** | `${BASE_URL}` | endpoint в сервисе `Dispatcher` |
+| **Payload URL** | `BASE_URL` | endpoint в сервисе `Dispatcher` |
 | **Content type** | `application/json` | Формат передачи данных (JSON-пакет) |
 | **Secret** | *оставьте пустым* | В текущей версии MVP проверка подписи отключена |
 | **SSL verification** | `Enable` | Рекомендуется для безопасного соединения через HTTPS |
